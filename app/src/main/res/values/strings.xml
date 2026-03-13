@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PZ17MahankoAnton</string>
+    <string name="writeinDB">Записать в БД</string>
+    <string name="readinlog">Прочитать всё в Лог</string>
+    <string name="textName">Введите имя</string>
+    <string name="Mail">Введите почту</string>
+    <string name="age">Введите возраст</string>
+    <string name="weight">Введите вес</string>
+</resources>
